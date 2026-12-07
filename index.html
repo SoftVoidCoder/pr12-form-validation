@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Регистрация и привязка карты</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Регистрация и привязка карты</h1>
+
+  <form id="reg-form" class="block" novalidate>
+    <div class="field">
+      <label for="login">Логин</label>
+      <input type="text" id="login" name="login" autocomplete="off">
+      <div class="error" id="login-error"></div>
+    </div>
+
+    <div class="field">
+      <label for="email">Email</label>
+      <input type="text" id="email" name="email" autocomplete="off">
+      <div class="error" id="email-error"></div>
+    </div>
+
+    <div class="field">
+      <label for="birth">Дата рождения (ДД.ММ.ГГГГ)</label>
+      <input type="text" id="birth" name="birth" inputmode="numeric" autocomplete="off">
+      <div class="error" id="birth-error"></div>
+    </div>
+
+    <div class="field">
+      <label for="phone">Телефон</label>
+      <input type="text" id="phone" name="phone" inputmode="numeric" placeholder="+7 (999) 123-45-67" autocomplete="off">
+      <div class="error" id="phone-error"></div>
+    </div>
+
+    <div class="field">
+      <label for="card">Номер карты</label>
+      <div class="with-note">
+        <input type="text" id="card" name="card" inputmode="numeric" placeholder="1234 5678 9012 3456" autocomplete="off">
+        <span id="card-system" class="note"></span>
+      </div>
+      <div class="error" id="card-error"></div>
+    </div>
+
+    <div class="field">
+      <label for="password">Пароль</label>
+      <input type="password" id="password" name="password" autocomplete="new-password">
+      <div class="error" id="password-error"></div>
+      <ul id="checklist" class="checklist">
+        <li data-rule="length">Не менее 8 символов</li>
+        <li data-rule="lower">Строчная латинская буква (a-z)</li>
+        <li data-rule="upper">Заглавная латинская буква (A-Z)</li>
+        <li data-rule="digit">Цифра (0-9)</li>
+        <li data-rule="special">Спецсимвол из набора !@#$%^&amp;*</li>
+      </ul>
+      <div id="strength" class="strength">Сложность: —</div>
+    </div>
+
+    <div class="field">
+      <label for="confirm">Подтверждение пароля</label>
+      <input type="password" id="confirm" name="confirm" autocomplete="new-password">
+      <div class="error" id="confirm-error"></div>
+    </div>
+
+    <button type="submit">Зарегистрироваться</button>
+  </form>
+
+  <div id="result"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
