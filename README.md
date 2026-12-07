@@ -16,11 +16,11 @@
 
 1. Форма с ошибками (запрещённый домен, 31.02.2000, слабый пароль):
 
-   ![Ошибки](screenshots/1_oshibki.png)
+   ![Ошибки](screenshots/1_oshibki.jpg)
 
 2. Успешная отправка:
 
-   ![Успех](screenshots/2_uspeh.png)
+   ![Успех](screenshots/2_uspeh.jpg)
 
 ## Файлы
 
